@@ -1,0 +1,313 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HarvestFlow KG | Smart Procurement</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app">
+
+        <aside class="sidebar">
+            <div class="logo">
+                <span class="logo-icon">🌱</span>
+                <div>
+                    <h2>HarvestFlow</h2>
+                    <small>KYRGYZSTAN</small>
+                </div>
+            </div>
+
+            <nav>
+                <a href="#dashboard" class="nav-link active">▦ Dashboard</a>
+                <a href="#inventory" class="nav-link">▤ Inventory</a>
+                <a href="#forecast" class="nav-link">◷ AI Forecast</a>
+                <a href="#procurement" class="nav-link">🛒 Procurement</a>
+                <a href="#suppliers" class="nav-link">♧ Suppliers</a>
+                <a href="#register-supplier" class="nav-link">＋ Register Supplier</a>
+                <a href="#orders" class="nav-link">▣ Orders</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <div class="status-dot"></div>
+                <span>System operational</span>
+            </div>
+        </aside>
+
+        <main class="main-content">
+
+            <header class="topbar">
+                <div>
+                    <p class="eyebrow">SMART AGRICULTURE PLATFORM</p>
+                    <h1>Dashboard</h1>
+                    <p class="subtitle">Monitor demand, inventory and procurement.</p>
+                </div>
+
+                <div class="topbar-right">
+                    <span class="live-status">● Live data</span>
+                    <div class="user-avatar">M</div>
+                </div>
+            </header>
+
+            <section id="dashboard">
+
+                <div class="welcome-banner">
+                    <div>
+                        <p class="banner-label">HARVESTFLOW INTELLIGENCE</p>
+                        <h2>Make smarter purchasing decisions.</h2>
+                        <p>AI-powered demand forecasting for your business.</p>
+                    </div>
+                    <div class="banner-icon">🌿</div>
+                </div>
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Overview</h2>
+                        <p>Your business at a glance</p>
+                    </div>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <span class="stat-label">Total products</span>
+                        <h3 id="total-products">—</h3>
+                        <span class="stat-note">In your inventory</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <span class="stat-label">7-day demand</span>
+                        <h3 id="total-demand">—</h3>
+                        <span class="stat-note">Forecasted quantity</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <span class="stat-label">To purchase</span>
+                        <h3 id="total-purchase">—</h3>
+                        <span class="stat-note">Recommended quantity</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <span class="stat-label">Suppliers</span>
+                        <h3 id="total-suppliers">—</h3>
+                        <span class="stat-note">Available partners</span>
+                    </div>
+                </div>
+
+            </section>
+
+            <section id="forecast" class="content-section">
+                <div class="section-heading">
+                    <div>
+                        <h2>AI Demand Forecast</h2>
+                        <p>Predicted demand for the next 7 days</p>
+                    </div>
+                    <span class="tag">AI POWERED</span>
+                </div>
+
+                <div class="panel">
+                    <div id="forecast-chart" class="forecast-chart">
+                        <p class="loading">Loading forecast...</p>
+                    </div>
+                    <div id="forecast-method" class="forecast-method"></div>
+                </div>
+            </section>
+
+            <section id="inventory" class="content-section">
+                <div class="section-heading">
+                    <div>
+                        <h2>Inventory</h2>
+                        <p>Current stock levels</p>
+                    </div>
+                </div>
+
+                <div class="panel table-panel">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Product</th>
+                                <th>Unit</th>
+                                <th>Price</th>
+                                <th>Current stock</th>
+                            </tr>
+                        </thead>
+                        <tbody id="inventory-body">
+                            <tr><td colspan="4">Loading inventory...</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section id="procurement" class="content-section">
+                <div class="section-heading">
+                    <div>
+                        <h2>Purchase Recommendations</h2>
+                        <p>What you should buy based on forecast and stock</p>
+                    </div>
+                </div>
+
+                <div class="panel table-panel">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Product</th>
+                                <th>7-day demand</th>
+                                <th>Current stock</th>
+                                <th>Recommended purchase</th>
+                            </tr>
+                        </thead>
+                        <tbody id="procurement-body">
+                            <tr><td colspan="4">Loading recommendations...</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section id="suppliers" class="content-section">
+                <div class="section-heading">
+                    <div>
+                        <h2>Local Suppliers</h2>
+                        <p>Your supply network</p>
+                    </div>
+                </div>
+
+                <div id="suppliers-list" class="suppliers-grid">
+                    <p class="loading">Loading suppliers...</p>
+                </div>
+            </section>
+<section id="register-supplier" class="content-section">
+
+    <div class="section-heading">
+        <div>
+            <h2>Register New Supplier</h2>
+            <p>Connect local farmers and suppliers to your business</p>
+        </div>
+    </div>
+
+    <div class="panel order-form-panel">
+        <form id="supplier-form">
+
+            <div class="form-group">
+                <label for="supplier-name">Farm or Supplier Name</label>
+                <input
+                    type="text"
+                    id="supplier-name"
+                    placeholder="Example: Green Valley Farm"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="supplier-phone">Phone Number</label>
+                <input
+                    type="tel"
+                    id="supplier-phone"
+                    placeholder="+996..."
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="supplier-address">Address</label>
+                <input
+                    type="text"
+                    id="supplier-address"
+                    placeholder="Bishkek, Kyrgyzstan"
+                    required
+                >
+            </div>
+
+            <button type="submit" class="create-order-btn">
+                Register Supplier
+            </button>
+
+            <p id="supplier-message"></p>
+
+        </form>
+    </div>
+
+</section>
+<section id="create-order" class="content-section">
+    <div class="section-heading">
+        <div>
+            <h2>Create New Order</h2>
+            <p>Order products directly from local suppliers</p>
+        </div>
+    </div>
+
+    <div class="panel order-form-panel">
+        <form id="order-form">
+
+            <div class="form-group">
+                <label for="order-product">Select product</label>
+                <select id="order-product" required>
+                    <option value="">Loading products...</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="order-supplier">Select supplier</label>
+                <select id="order-supplier" required>
+                    <option value="">Loading suppliers...</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="order-quantity">Quantity (kg)</label>
+                <input
+                    type="number"
+                    id="order-quantity"
+                    min="0.01"
+                    step="0.01"
+                    placeholder="Enter quantity"
+                    required
+                >
+            </div>
+
+            <button type="submit" class="create-order-btn">
+                Create Order
+            </button>
+
+            <p id="order-message"></p>
+
+        </form>
+    </div>
+</section>
+
+            <section id="orders" class="content-section">
+                <div class="section-heading">
+                    <div>
+                        <h2>Recent Orders</h2>
+                        <p>Track your procurement activity</p>
+                    </div>
+                </div>
+
+                <div class="panel table-panel">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Order ID</th>
+                                <th>Product</th>
+                                <th>Quantity</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="orders-body">
+                            <tr><td colspan="4">Loading orders...</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <footer>
+                <p>HarvestFlow KG © 2026 · Connecting cafes with local agriculture</p>
+            </footer>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+# Versions match your current .venv_new, so everything keeps working as before.
+fastapi==0.168.1
+uvicorn==0.58.0
+sqlalchemy==2.1.10
+pymysql==1.2.4
+python-dotenv==1.2.4
+pydantic==2.14.4
+numpy==2.5.5
+pandas==3.1.2
+scikit-learn==1.10.0
+# Needed only if your MySQL user uses "caching_sha2_password" and the connection
+# error mentions "cryptography". Uncomment if you see that error:
+# cryptography

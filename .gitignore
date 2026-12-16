@@ -1,0 +1,17 @@
+# Secrets - never commit or send these
+.env
+backend/.env
+
+# Virtual environments (can be recreated with: pip install -r backend/requirements.txt)
+.venv/
+.venv_new/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
