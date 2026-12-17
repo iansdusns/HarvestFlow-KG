@@ -161,16 +161,15 @@ function renderOrders(orders, products) {
                     <span class="live-status">${order.status}</span>
                 </td>
                 <td>
-                    ${
-                        isReceived
-                            ? '<span style="color:#23865b;">✓ Received</span>'
-                            : `<button
+                    ${isReceived
+                ? '<span style="color:#23865b;">✓ Received</span>'
+                : `<button
                                 class="receive-order-btn"
                                 onclick="receiveOrder(${order.id})"
                             >
                                 Mark as Received
                             </button>`
-                    }
+            }
                 </td>
             </tr>
         `;
@@ -338,7 +337,7 @@ async function loadOrderOptions() {
 }
 
 // Create a new order
-document.getElementById("order-form").addEventListener("submit", async function(event) {
+document.getElementById("order-form").addEventListener("submit", async function (event) {
     event.preventDefault();
 
     const productId = Number(document.getElementById("order-product").value);
@@ -346,7 +345,7 @@ document.getElementById("order-form").addEventListener("submit", async function(
     const quantity = Number(document.getElementById("order-quantity").value);
 
     const message = document.getElementById("order-message");
-const button = event.currentTarget.querySelector(".create-order-btn");
+    const button = event.currentTarget.querySelector(".create-order-btn");
     if (!productId || !supplierId || !quantity || quantity <= 0) {
         message.textContent = "Please fill in all fields correctly.";
         message.style.color = "#c0392b";
@@ -402,7 +401,7 @@ loadOrderOptions();
 const supplierForm = document.getElementById("supplier-form");
 
 if (supplierForm) {
-    supplierForm.addEventListener("submit", async function(event) {
+    supplierForm.addEventListener("submit", async function (event) {
         event.preventDefault();
 
         const name = document.getElementById("supplier-name").value.trim();
@@ -452,6 +451,7 @@ if (supplierForm) {
         }
     });
 }
+
 // Capito menu
 let menuItems = [];
 
@@ -491,6 +491,14 @@ function renderMenu(items) {
             <h3>${item.name}</h3>
             <p>${item.category || "Other"}</p>
             <p>${item.description || "No description available."}</p>
+            <p>
+                Weight:
+                ${item.portion_weight_g !== null &&
+            item.portion_weight_g !== undefined
+            ? `${item.portion_weight_g} g`
+            : "Not specified"
+        }
+            </p>
             <h3>${formatNumber(item.price)} KGS</h3>
         </div>
     `).join("");
