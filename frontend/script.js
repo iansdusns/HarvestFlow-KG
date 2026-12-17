@@ -1,6 +1,5 @@
 
-const API_URL = "http://127.0.0.1:8001";
-
+const API_URL = "https://harvest-flow-kg.vercel.app";
 // Load data from backend
 async function getData(endpoint) {
     const response = await fetch(`${API_URL}${endpoint}`);
