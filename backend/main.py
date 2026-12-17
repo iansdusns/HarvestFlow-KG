@@ -1,10 +1,10 @@
-from fastapi import FastAPI, Depends
+from fastapi import FastAPI, Depends, Body
 from fastapi.middleware.cors import CORSMiddleware
 from sqlalchemy import text, func
 from datetime import date, timedelta
 from sqlalchemy.orm import Session
 from database import engine, SessionLocal
-from models import Product, Supplier, Order, DailyUsage
+from models import Product, Supplier, Order, DailyUsage, MenuItem
 from database import Base
 
 
@@ -276,3 +276,64 @@ def get_ml_forecast(
     result = forecast_next_7_days(db, product_id)
 
     return result
+
+# Get Capito menu
+@app.get("/api/menu")
+def get_menu(db: Session = Depends(get_db)):
+    items = db.query(MenuItem).order_by(MenuItem.category, MenuItem.name).all()
+
+    return [
+        {
+            "id": item.id,
+            "name": item.name,
+            "category": item.category,
+            "description": item.description,
+            "price": float(item.price),
+            "portion_weight_g": item.portion_weight_g,
+            "source": item.source
+        }
+        for item in items
+    ]
+
+
+# Import menu items in bulk
+@app.post("/api/menu/import")
+def import_menu(
+    items: list[dict] = Body(...),
+    db: Session = Depends(get_db)
+):
+    added = 0
+
+    for item in items:
+        name = item.get("name")
+        price = item.get("price_kgs", item.get("price"))
+
+        if not name or price is None:
+            continue
+
+        existing = db.query(MenuItem).filter(
+            MenuItem.name == name
+        ).first()
+
+        if existing:
+            continue
+
+        new_item = MenuItem(
+            name=name,
+            category=item.get("category"),
+            description=item.get("description"),
+            price=price,
+            portion_weight_g=item.get("portion_weight_g"),
+            source="Capito menu"
+        )
+
+        db.add(new_item)
+        added += 1
+
+    db.commit()
+
+    return {
+        "message": "Menu imported successfully",
+        "added": added,
+        "total": db.query(MenuItem).count()
+    }

@@ -46,3 +46,15 @@ class DailyUsage(Base):
     product_id = Column(Integer, nullable=False)
     quantity_used = Column(DECIMAL(10, 2), nullable=False)
     usage_date = Column(Date, nullable=False)    
+
+# Capito menu table
+class MenuItem(Base):
+    __tablename__ = "menu_items"
+
+    id = Column(Integer, primary_key=True, index=True)
+    name = Column(String(200), nullable=False)
+    category = Column(String(100))
+    description = Column(String(1000))
+    price = Column(DECIMAL(10, 2), nullable=False)
+    portion_weight_g = Column(Integer)
+    source = Column(String(100), default="Capito menu")
