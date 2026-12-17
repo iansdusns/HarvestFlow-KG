@@ -5,6 +5,9 @@ from datetime import date, timedelta
 from sqlalchemy.orm import Session
 from database import engine, SessionLocal
 from models import Product, Supplier, Order, DailyUsage
+from database import Base
+
+
 from ml_model import forecast_next_7_days
 from schemas import (
     ProductCreate, ProductResponse,
@@ -12,7 +15,8 @@ from schemas import (
     OrderCreate, OrderResponse,
     DailyUsageCreate, DailyUsageResponse
 )
-
+# Create database tables if they do not exist
+Base.metadata.create_all(bind=engine)
 # Create our backend application
 app = FastAPI(title="HarvestFlow KG")
 
