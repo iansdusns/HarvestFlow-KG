@@ -452,3 +452,90 @@ if (supplierForm) {
         }
     });
 }
+// Capito menu
+let menuItems = [];
+
+// Load menu from backend
+async function loadMenu() {
+    try {
+        menuItems = await getData("/api/menu");
+
+        renderMenu(menuItems);
+        loadMenuCategories();
+
+    } catch (error) {
+        console.error("Menu loading error:", error);
+
+        document.getElementById("menu-list").innerHTML =
+            "<p>Could not load menu. Please try again later.</p>";
+
+        document.getElementById("menu-count").textContent =
+            "Menu loading error";
+    }
+}
+
+// Display menu items
+function renderMenu(items) {
+    const container = document.getElementById("menu-list");
+    const count = document.getElementById("menu-count");
+
+    count.textContent = `${items.length} menu items found`;
+
+    if (items.length === 0) {
+        container.innerHTML = "<p>No menu items found.</p>";
+        return;
+    }
+
+    container.innerHTML = items.map(item => `
+        <div class="supplier-card">
+            <h3>${item.name}</h3>
+            <p>${item.category || "Other"}</p>
+            <p>${item.description || "No description available."}</p>
+            <h3>${formatNumber(item.price)} KGS</h3>
+        </div>
+    `).join("");
+}
+
+// Load menu categories
+function loadMenuCategories() {
+    const categorySelect = document.getElementById("menu-category");
+
+    const categories = [...new Set(
+        menuItems.map(item => item.category).filter(Boolean)
+    )].sort();
+
+    categorySelect.innerHTML =
+        '<option value="">All categories</option>';
+
+    categories.forEach(category => {
+        const option = document.createElement("option");
+        option.value = category;
+        option.textContent = category;
+        categorySelect.appendChild(option);
+    });
+}
+
+// Search and filter menu
+function filterMenu() {
+    const search = document.getElementById("menu-search")
+        .value.toLowerCase();
+
+    const category = document.getElementById("menu-category").value;
+
+    const filteredItems = menuItems.filter(item => {
+        const matchesName = item.name.toLowerCase().includes(search);
+        const matchesCategory = !category || item.category === category;
+
+        return matchesName && matchesCategory;
+    });
+
+    renderMenu(filteredItems);
+}
+
+// Menu search event
+document.getElementById("menu-search").addEventListener("input", filterMenu);
+
+document.getElementById("menu-category").addEventListener("change", filterMenu);
+
+// Start loading menu
+loadMenu();

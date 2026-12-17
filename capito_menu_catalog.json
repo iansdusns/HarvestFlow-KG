@@ -1,0 +1,1766 @@
+[
+  {
+    "category": "Завтраки",
+    "name": "Бенедикт с семгой и авокадо",
+    "description": "Блюдо представляет собой сочетание хрустящего бородинского хлеба с орехами, сытного сырного крема, нежной маринованной сёмги, гуакамоле из авокадо, свежих овощей и зелени. Вкус разнообразный и насыщенный, объединяет в себе сливочные и пряные нотки. О",
+    "price_kgs": 720,
+    "portion_weight_g": 370,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Завтраки",
+    "name": "Блины с мясом и греческим йогуртом",
+    "description": "Это сытное блюдо, в котором тонкие блины из специального теста сочетаются с сочной мясной начинкой и освежающей заправкой из греческого йогурта",
+    "price_kgs": 420,
+    "portion_weight_g": 300,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Завтраки",
+    "name": "Блины со сметаной",
+    "description": "Это тонкие и нежные блины на основе пшеничной муки с добавлением молока, минеральной воды, растительного масла, яиц, соли и сахара. При подаче блюдо дополняют сметаной, которая придаёт ему нежный и слегка кисловатый вкус",
+    "price_kgs": 250,
+    "portion_weight_g": 200,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Завтраки",
+    "name": "Гранола",
+    "description": "Сочетает в себе сладость изюма и кураги, насыщенность грецкого ореха и семечек, а также нежность кокосовой стружки и мёда. Всё это гармонично сочетается с овсяными хлопьями. Завершает картину кисло-сладкий вкус свежей смородины и нежный греческий йог",
+    "price_kgs": 480,
+    "portion_weight_g": 280,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Завтраки",
+    "name": "Завтрак белковый с курицей",
+    "description": "Это первый приём пищи после длительного ночного перерыва, который заряжает энергией на весь день. Он должен быть питательным, но при этом лёгким, чтобы пробудить организм и подготовить его к активному дню",
+    "price_kgs": 720,
+    "portion_weight_g": 400,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Завтраки",
+    "name": "Завтрак защитника",
+    "description": "Сытный завтрак с разнообразными ингредиентами. Мини-багет служит основой, ветчина придаёт насыщенность, шампиньоны — грибной аромат, яйцо и картофель делают блюдо более сытным, шпинат и микрозелень добавляют свежесть, помидоры — сочность, моцарелла в",
+    "price_kgs": 590,
+    "portion_weight_g": 550,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Завтраки",
+    "name": "Завтрак фермера",
+    "description": "Это сбалансированный и сытный завтрак, который включает в себя яйцо, ветчину и отварной картофель. Овощи и зелень добавляют блюду свежести и сочности, а соус винегрет объединяет все ингредиенты в единое целое",
+    "price_kgs": 490,
+    "portion_weight_g": 320,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Завтраки",
+    "name": "Ирландский завтрак",
+    "description": "Это сбалансированный и сытный завтрак, который включает в себя яйцо, сосиски и отварной картофель. В блюде также есть грибы, овощи и микрозелень, а хрустящий тост и соус винегрет добавляют ему текстурности и сочности",
+    "price_kgs": 560,
+    "portion_weight_g": 470,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Завтраки",
+    "name": "Каша пшенная",
+    "description": "Это сытное и ароматное блюдо, приготовленное из пшена с добавлением сахара и соли. Сливочное масло придаёт каше нежный вкус, а яблоко и ягодный конфитюр привносят сладкие и кислые нотки. Микрозелень служит украшением и добавляет свежести",
+    "price_kgs": 275,
+    "portion_weight_g": 390,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Завтраки",
+    "name": "Каша с талканом",
+    "description": "Завтрак представляет собой сытный и питательный приём пищи, который заряжает энергией на весь день. Это время, когда можно насладиться тёплым и ароматным блюдом, которое дарит ощущение уюта и комфорта",
+    "price_kgs": 275,
+    "portion_weight_g": 360,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Завтраки",
+    "name": "Круассан Капрезе",
+    "description": "Круассан с сочными и свежими ингредиентами. Сырный крем придаёт нежность, моцарелла добавляет сливочность, помидоры — сочность, салат айсберг вносит свежесть, соус песто обогащает вкус. Круассан Капрезе понравится любителям несладкой выпечки с овощам",
+    "price_kgs": 390,
+    "portion_weight_g": 280,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Завтраки",
+    "name": "Круассан Классический",
+    "description": "Круассан с нежным вкусом. Мука придаёт структуру, сливочное масло — сочность, молоко добавляет мягкость, сахар — сладость, дрожжи делают тесто пышным. Круассан классический понравится любителям традиционной выпечки",
+    "price_kgs": 150,
+    "portion_weight_g": 100,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Завтраки",
+    "name": "Круассан карамельный",
+    "description": "Мягкие аппетитные булочки в форме полумесяца",
+    "price_kgs": 320,
+    "portion_weight_g": 185,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Завтраки",
+    "name": "Круассан с колбасой",
+    "description": "Круассан с солёными и свежими нотами. Колбаса придаёт насыщенный вкус, сырный крем — нежность, листья салата вносят свежесть, помидоры добавляют сочность. Круассан с колбасой понравится любителям несладкой выпечки с мясными ингредиентами",
+    "price_kgs": 340,
+    "portion_weight_g": 215,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Завтраки",
+    "name": "Круассан с миндальным сиропом",
+    "description": "Круассан с миндальным вкусом. Заварной миндальный крем придаёт нежность, миндальные слайсы добавляют хрустящую текстуру, миндальный сироп усиливает аромат и сладость. Круассан с миндальным сиропом понравится любителям сладкой выпечки с ореховыми нота",
+    "price_kgs": 300,
+    "portion_weight_g": 170,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Завтраки",
+    "name": "Круассан с нутеллой",
+    "description": "Круассан с насыщенным шоколадным вкусом. Нутелла придаёт сладость и кремовость. Круассан с нутеллой понравится любителям сладкой выпечки с ореховым оттенком",
+    "price_kgs": 320,
+    "portion_weight_g": 130,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Завтраки",
+    "name": "Круассан с семгой",
+    "description": "Круассан с солёными и свежими нотами. Маринованная сёмга придаёт насыщенный вкус, сырный крем — нежность, соус авокадо добавляет кремовость, помидоры и руккола вносят свежесть. Круассан с сёмгой понравится любителям несладкой выпечки с рыбой",
+    "price_kgs": 650,
+    "portion_weight_g": 230,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Завтраки",
+    "name": "Круассан с сыром",
+    "description": "Круассан с насыщенным сырным вкусом. Сыр гауда придаёт сливочность и лёгкую пикантность. Круассан с сыром понравится любителям несладкой выпечки с сыром",
+    "price_kgs": 280,
+    "portion_weight_g": 150,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Завтраки",
+    "name": "Круассан с фисташковым кремом",
+    "description": "Круассан с нежным фисташковым вкусом. Заварной крем придаёт мягкость, фисташковая паста — характерный аромат и вкус, очищенные фисташки добавляют хрустящую текстуру. Круассан с фисташковым кремом понравится любителям сладкой выпечки с ореховыми нотам",
+    "price_kgs": 320,
+    "portion_weight_g": 170,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Завтраки",
+    "name": "Круассан с шоколадным кремом и бананом",
+    "description": "Круассан с нежным карамельным вкусом",
+    "price_kgs": 350,
+    "portion_weight_g": 200,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Завтраки",
+    "name": "Кыргызский завтрак",
+    "description": "Завтрак представляет собой сытный и питательный приём пищи, который заряжает энергией на весь день. Это время, когда можно насладиться тёплым и ароматным блюдом, которое дарит ощущение уюта и комфорта",
+    "price_kgs": 590,
+    "portion_weight_g": 425,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Завтраки",
+    "name": "Овсяная каша",
+    "description": "Это сытное и согревающее блюдо, которое может быть идеальным вариантом для завтрака. Каша приготовлена из овсянки, сваренной на молоке с добавлением сливок и сливочного масла. Сладость и аромат каше придают сахар и соль, а яблоко и конфитюр добавляют",
+    "price_kgs": 275,
+    "portion_weight_g": 330,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Завтраки",
+    "name": "Превкусный омлет",
+    "description": "Омлет с золотистой корочкой и нежным вкусом. Хрустящий тост гармонично сочетается с мягкой текстурой блюда. Овощи придают сочность, а соус винегрет — пикантность. Получается питательный и сбалансированный завтрак",
+    "price_kgs": 410,
+    "portion_weight_g": 290,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Завтраки",
+    "name": "Рисовая каша",
+    "description": "Это сытное и согревающее блюдо, которое может быть идеальным вариантом для завтрака. Каша приготовлена из риса, сваренного на молоке с добавлением сливок и сливочного масла. Сладость и аромат каше придают сахар и соль, а яблоко и конфитюр добавляют п",
+    "price_kgs": 275,
+    "portion_weight_g": 330,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Завтраки",
+    "name": "Скрэмбл со страчателлой",
+    "description": "Блюдо представляет собой нежный и слегка кремовый яичный скрэмбл, который идеально сочетается с мягким сыром страчателла и лёгкими нотками вяленых помидоров черри. Бородинский хлеб придаёт ему приятную текстуру и аромат. Завершает картину микс-салат",
+    "price_kgs": 450,
+    "portion_weight_g": 320,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Завтраки",
+    "name": "Сырники-ванильки",
+    "description": "Это нежные сырники из творога с добавлением манной крупы, сахара, соли и ванилина. Их подают с ванильным соусом и ягодным конфитюром, что придаёт блюду особый вкус и аромат",
+    "price_kgs": 450,
+    "portion_weight_g": 250,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Завтраки",
+    "name": "Творожок ягодный",
+    "description": "Это десерт на основе творога, который имеет нежный вкус. Сметана придаёт ему кремовую текстуру, а джем — лёгкую сладость. Свежая клубника и мята добавляют яркие ягодные ноты и свежесть, а семена чиа приятно похрустывают на зубах",
+    "price_kgs": 430,
+    "portion_weight_g": 230,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Завтраки",
+    "name": "Тренди завтрак",
+    "description": "Блюдо имеет насыщенный вкус. В нём гармонично сочетаются разные ингредиенты, создавая разнообразие текстур и оттенков",
+    "price_kgs": 720,
+    "portion_weight_g": 440,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Завтраки",
+    "name": "Хумус с грибами",
+    "description": "Паста из нута с насыщенным вкусом и нежными нотками оливкового и кунжутного масла. В хумусе — пикантность чеснока, свежесть зелени и лёгкие овощные акценты. Хумус с грибами понравится любителям закусок с кремовой текстурой и умеренной остротой",
+    "price_kgs": 490,
+    "portion_weight_g": 300,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Завтраки",
+    "name": "Чиа пудинг с гранолой и фруктами",
+    "description": "Этот завтрак или десерт обеспечивает чувство насыщения и сохраняет баланс. Пудинг из семян чиа с мягкой текстурой идеально дополняется хрустящими гранулами и свежими фруктами",
+    "price_kgs": 390,
+    "portion_weight_g": 300,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Завтраки",
+    "name": "Шакшука с питой",
+    "description": "Это блюдо представляет собой сочетание яиц и овощей, обжаренных на ароматном чесночном масле. Лук, болгарский перец и перец чили добавляют вкусу остроты, а помидоры — сочности и сладости. Суп томатный делает вкус более насыщенным, а фокачча служит сы",
+    "price_kgs": 440,
+    "portion_weight_g": 320,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Холодные напитки",
+    "name": "Bowl Матча-черника",
+    "description": "Охлаждённый напиток с матчей. Порошок матча придаёт характерный зелёный цвет и нежный умами-вкус, мёд акациевый добавляет лёгкую сладость, лёд охлаждает. Айс матча понравится любителям освежающих и необычных напитков",
+    "price_kgs": 620,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Холодные напитки",
+    "name": "Bowl матча-крем",
+    "description": "Охлаждённый напиток с матчей. Порошок матча придаёт характерный зелёный цвет и нежный умами-вкус, мёд акациевый добавляет лёгкую сладость, лёд охлаждает. Айс матча понравится любителям освежающих и необычных напитков",
+    "price_kgs": 510,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Холодные напитки",
+    "name": "Dark Cherry",
+    "description": "Охлаждённый напиток с матчей. Порошок матча придаёт характерный зелёный цвет и нежный умами-вкус, мёд акациевый добавляет лёгкую сладость, лёд охлаждает. Айс матча понравится любителям освежающих и необычных напитков",
+    "price_kgs": 320,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Холодные напитки",
+    "name": "Juice Ball",
+    "description": "Освежающий напиток, охлажденный до низкой температуры, которым можно насладиться в любое время дня. Прекрасно утоляет жажду",
+    "price_kgs": 290,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Холодные напитки",
+    "name": "Pink Drink",
+    "description": "Освежающий напиток, охлажденный до низкой температуры, которым можно насладиться в любое время дня. Прекрасно утоляет жажду",
+    "price_kgs": 320,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Холодные напитки",
+    "name": "Айс Фильтр Гранат",
+    "description": "Ароматный фильтр-кофе с лавандовым сиропом и свежим гранатом. Лёгкий, освежающий и яркий по вкусу",
+    "price_kgs": 350,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Холодные напитки",
+    "name": "Айс какао классик",
+    "description": "Холодный напиток освежает за счёт дроблёного льда. Какао придаёт насыщенный шоколадный вкус и тёплый аромат. Сочетание ингредиентов создаёт баланс между прохладой и бархатистой глубиной какао. Напиток получается не слишком сладким, с отчётливой шокол",
+    "price_kgs": 350,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Холодные напитки",
+    "name": "Айс капучино Карамель",
+    "description": "Холодный кофейный напиток с карамельным вкусом. Эспрессо и кофе придают насыщенный аромат, молоко — нежность, карамельный сироп добавляет сладость, лёд охлаждает. Айс капучино Карамель понравится любителям холодных кофейных напитков",
+    "price_kgs": 270,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Холодные напитки",
+    "name": "Айс фильтр Кокос",
+    "description": "Лёгкий, освежающий напиток с тропическими нотками. Ароматный фильтр-кофе в сочетании с кокосовым сиропом. Украшен воздушными сливками, долькой апельсина, стружкой горького шоколада, которая добавляет лёгкую горчинку, создаёт нежный баланс вкусов",
+    "price_kgs": 350,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Холодные напитки",
+    "name": "Айс фраппучино",
+    "description": "Освежающий напиток, охлажденный до низкой температуры, которым можно насладиться в любое время дня. Прекрасно утоляет жажду",
+    "price_kgs": 380,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Холодные напитки",
+    "name": "Айс фраппучино матча",
+    "description": "Освежающий напиток, охлажденный до низкой температуры, которым можно насладиться в любое время дня. Прекрасно утоляет жажду",
+    "price_kgs": 430,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Холодные напитки",
+    "name": "Айс-американо",
+    "description": "Освежающий напиток, охлажденный до низкой температуры, которым можно насладиться в любое время дня. Прекрасно утоляет жажду",
+    "price_kgs": 250,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Холодные напитки",
+    "name": "Айс-капучино",
+    "description": "Освежающий напиток, охлажденный до низкой температуры, которым можно насладиться в любое время дня. Прекрасно утоляет жажду",
+    "price_kgs": 270,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Холодные напитки",
+    "name": "Айс-латте",
+    "description": "Освежающий напиток, охлажденный до низкой температуры, которым можно насладиться в любое время дня. Прекрасно утоляет жажду",
+    "price_kgs": 270,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Холодные напитки",
+    "name": "Айс-матча",
+    "description": "Охлаждённый напиток с матчей. Порошок матча придаёт характерный зелёный цвет и нежный умами-вкус, мёд акациевый добавляет лёгкую сладость, лёд охлаждает. Айс матча понравится любителям освежающих и необычных напитков",
+    "price_kgs": 430,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Холодные напитки",
+    "name": "Айс-матча Дыня-банан",
+    "description": "Охлаждённый напиток с матчей. Порошок матча придаёт характерный зелёный цвет и нежный умами-вкус, мёд акациевый добавляет лёгкую сладость, лёд охлаждает. Айс матча понравится любителям освежающих и необычных напитков",
+    "price_kgs": 360,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Холодные напитки",
+    "name": "Айс-матча Нектар",
+    "description": "Охлаждённый напиток с матчей. Порошок матча придаёт характерный зелёный цвет и нежный умами-вкус, мёд акациевый добавляет лёгкую сладость, лёд охлаждает. Айс матча понравится любителям освежающих и необычных напитков",
+    "price_kgs": 360,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Холодные напитки",
+    "name": "Айс-матча Сакура",
+    "description": "Охлаждённый напиток с матчей. Порошок матча придаёт характерный зелёный цвет и нежный умами-вкус, мёд акациевый добавляет лёгкую сладость, лёд охлаждает. Айс матча понравится любителям освежающих и необычных напитков",
+    "price_kgs": 360,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Холодные напитки",
+    "name": "Айс-ти",
+    "description": "Охлаждённый чай с сахаром понравится любителям освежающих напитков",
+    "price_kgs": 285,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Холодные напитки",
+    "name": "Аффогато матча",
+    "description": "Охлаждённый напиток с матчей. Порошок матча придаёт характерный зелёный цвет и нежный умами-вкус, мёд акациевый добавляет лёгкую сладость, лёд охлаждает. Айс матча понравится любителям освежающих и необычных напитков",
+    "price_kgs": 480,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Холодные напитки",
+    "name": "Лимон фреш",
+    "description": "Полезный напиток, приготовленный из свежих фруктов",
+    "price_kgs": 220,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Холодные напитки",
+    "name": "Лимонад",
+    "description": "Легкий освежающий напиток",
+    "price_kgs": 320,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Холодные напитки",
+    "name": "Милкшейк",
+    "description": "Напиток на основе молока и мороженого. Имеет сладкий, нежный и насыщенный вкус",
+    "price_kgs": 410,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Холодные напитки",
+    "name": "Смузи",
+    "description": "Содержит много витаминов, минералов и антиоксидантов",
+    "price_kgs": 360,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Холодные напитки",
+    "name": "Фреш",
+    "description": "Полезный напиток, приготовленный из свежих фруктов",
+    "price_kgs": 220,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Холодные напитки",
+    "name": "Фреш",
+    "description": "Полезный напиток, приготовленный из свежих фруктов",
+    "price_kgs": 170,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Холодные напитки",
+    "name": "Эспрессо-тоник",
+    "description": "Кофейный напиток представляет собой комбинацию крепкого и ароматного эспрессо и прохладного и газированного тоника",
+    "price_kgs": 380,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Горячие блюда",
+    "name": "Poke Bowl с семгой",
+    "description": "Лёгкий и свежий Poke Bowl с сочной сёмгой. Огурцы придают хруст, а черри — сладость. Сельдерей добавляет лёгкую пикантность, а рис объединяет все вкусы в гармоничное блюдо",
+    "price_kgs": 730,
+    "portion_weight_g": 380,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Горячие блюда",
+    "name": "Бефстроганов",
+    "description": "Блюдо сочетает в себе мягкое мясо и хрустящие овощи. Нежность бон-филе гармонично сочетается с лёгкой остротой лука и пикантностью корнишонов. Белое вино и горчица придают вкусу изысканность, а сливочное масло и сливки — насыщенность. Картофель и пом",
+    "price_kgs": 820,
+    "portion_weight_g": 350,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Горячие блюда",
+    "name": "Домашние пельмени в томатном соусе",
+    "description": "Этот суп отличается своей свежестью и легкостью. Он прекрасно утоляет голод, не перегружая желудок, и дарит ощущение легкости и бодрости",
+    "price_kgs": 560,
+    "portion_weight_g": 440,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Горячие блюда",
+    "name": "Запеченная говядина под сырным соусом из печи",
+    "description": "Это сочное, тающее во рту блюдо, где нежное, хорошо пропечённое мясо гармонично сочетается с кремовой, насыщенной сырной заправкой. Секрет сочности часто в том, что мясо предварительно обжаривают до лёгкой корочки, а затем доводят до готовности в печ",
+    "price_kgs": 860,
+    "portion_weight_g": 360,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Горячие блюда",
+    "name": "Запеченная конина под соусом ВВО из печи",
+    "description": "Это популярные блюда, где мясо запекается с добавлением соевого соуса, специй и часто — лука или чеснока. Соевый соус хорошо смягчает волокна конины, делая её сочной и нежной",
+    "price_kgs": 890,
+    "portion_weight_g": 390,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Горячие блюда",
+    "name": "Индейка под сливочным соусом с овощами",
+    "description": "Это сытное, но при этом нежное и ароматное блюдо. Его главный секрет — в гармоничном сочетании диетического мяса индейки, свежих овощей и бархатистого сливочного соуса",
+    "price_kgs": 810,
+    "portion_weight_g": 460,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Горячие блюда",
+    "name": "Картофель жареный по-домашнему с грибами",
+    "description": "Это сытное и ароматное блюдо, где хрустящие, хорошо прожаренные дольки картофеля гармонично сочетаются с сочными грибами и луком",
+    "price_kgs": 420,
+    "portion_weight_g": 350,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Горячие блюда",
+    "name": "Котлета из индейки",
+    "description": "Нежная котлета из филе индейки, приготовленная до золотистой корочки. Сливочный соус придаёт блюду лёгкую пикантность, а зелёная чечевица добавляет питательности и гармонично дополняет вкус индейки",
+    "price_kgs": 590,
+    "portion_weight_g": 290,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Горячие блюда",
+    "name": "Котлета с соусом демиглас",
+    "description": "Сочная телятина с бархатным соусом в сочетании с воздушным картофельным пюре, хрустящими хлопьями, томатами черри и свежей микрозеленью",
+    "price_kgs": 610,
+    "portion_weight_g": 340,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Горячие блюда",
+    "name": "Котлеты по-киевски",
+    "description": "Сочные куриные котлеты с хрустящей корочкой. В блюде — нежные нотки картофеля, лёгкая кислинка вяленых томатов и пикантность халапеньо. Котлеты по-киевски понравятся любителям сочных мясных блюд с яркими вкусовыми акцентами",
+    "price_kgs": 590,
+    "portion_weight_g": 325,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Горячие блюда",
+    "name": "Крылышки с соусом BBQ",
+    "description": "Куриные крылья в аппетитном соусе BBQ с лёгкой остротой и дымными нотками. В блюде — гарнир из картофеля и пикантный соус горгонзола, а зелёный лук добавляет свежесть. Крылышки с соусом BBQ понравятся любителям сочных мясных блюд с ярким вкусом",
+    "price_kgs": 690,
+    "portion_weight_g": 250,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Горячие блюда",
+    "name": "Куриные бедрышки под апельсиновым соусом и запеченным картофелем",
+    "description": "Это сытное и яркое блюдо для семейного ужина или праздничного стола. Секрет вкуса — в гармоничном сочетании сладковатого, чуть кислого апельсинового соуса и румяной корочки на курице, а также в ароматном запечённом картофеле",
+    "price_kgs": 620,
+    "portion_weight_g": 275,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Горячие блюда",
+    "name": "Курица Капрезе",
+    "description": "Блюдо сочетает в себе нежность курицы и пикантность овощей. Помидоры и соус песто придают вкусу лёгкую кислинку, а сыр моцарелла в рассоле — солоноватость и сливочность. Вяленые помидоры черри и огурцы добавляют пряности и уравновешивают аромат микс",
+    "price_kgs": 710,
+    "portion_weight_g": 290,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Горячие блюда",
+    "name": "Курица в сливочном соусе с гречкой",
+    "description": "Это блюдо сочетает в себе сочное куриное филе, ароматный сливочный соус с грибами и чесноком, а также питательную гречку. Репчатый лук, брокколи, вяленые помидоры черри и зелень добавляют вкусу насыщенности. Белое вино и сливки делают соус нежным, а",
+    "price_kgs": 660,
+    "portion_weight_g": 400,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Горячие блюда",
+    "name": "Курица-эскалоп",
+    "description": "Блюдо сочетает в себе нежность куриного филе и сочность овощей. Лимон и соус винегрет придают вкусу лёгкую кислинку, а микс-салат, огурцы и помидоры — свежесть. Сливочное масло и запечённый картофель добавляют насыщенности",
+    "price_kgs": 710,
+    "portion_weight_g": 310,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Горячие блюда",
+    "name": "Медальоны",
+    "description": "Блюдо сочетает в себе нежность мяса и пикантность соуса. Масло на гриль придаёт вкусу изысканность, а сыр креметте, сливки и сливочное масло — насыщенность и сливочность. Пюре картофельное и зелёный горох добавляют сочности и уравновешивают аромат со",
+    "price_kgs": 1250,
+    "portion_weight_g": 290,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Горячие блюда",
+    "name": "Мясной микс",
+    "description": "Блюдо сочетает в себе разные виды мяса и овощей. Нежное куриное филе и сочное бон-филе создают гармоничную комбинацию вкусов. Томатный суп придаёт мясному миксу лёгкую кислинку, а соус винегрет добавляет пикантности. Освежающий микс-салат, хрустящие",
+    "price_kgs": 850,
+    "portion_weight_g": 470,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Горячие блюда",
+    "name": "Пельмени запеченные в сливочном соусе",
+    "description": "Это сытное и сочное блюдо, где пельмени готовятся сразу в соусе, а затем доводятся до румяной корочки в духовке. Такой способ приготовления позволяет пельменям пропитаться нежным сливочным вкусом, а сверху образуется аппетитная сырная корочка",
+    "price_kgs": 560,
+    "portion_weight_g": 300,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Горячие блюда",
+    "name": "Рулет из семги и запеченный в печи под лимонным соусом",
+    "description": "Это изящная горячая закуска или даже чуть более основательное блюдо для особого случая",
+    "price_kgs": 1150,
+    "portion_weight_g": 390,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Горячие блюда",
+    "name": "Стейк рибай собственной ферментации с соусом демиглас",
+    "description": "Это премиальный отруб мраморной говядины (толстый край с 6-го по 12-е ребро), который перед приготовлением прошёл процесс ферментации",
+    "price_kgs": 1960,
+    "portion_weight_g": 480,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Горячие блюда",
+    "name": "Тушенка из говядины",
+    "description": "Нежная тушёнка из говядины с рассыпчатой гречкой. Яйцо добавляет блюду насыщенность, а говядина придаёт насыщенный вкус. Гречка гармонично дополняет мясо, создавая уютное сочетание",
+    "price_kgs": 790,
+    "portion_weight_g": 380,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Горячие блюда",
+    "name": "Форель на гриле",
+    "description": "Блюдо сочетает в себе нежную форель и хрустящие овощи. Лимон и розмарин придают вкусу лёгкую кислинку и свежесть. Сливочное масло и сыр креметте добавляют насыщенности и пикантности. Картофель и вяленые черри уравновешивают аромат грибов",
+    "price_kgs": 990,
+    "portion_weight_g": 340,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Горячие блюда",
+    "name": "Шницель Неаполитанский",
+    "description": "Это изысканное сочетание мяса и овощей, приготовленное до совершенства. Каждый кусочек тает во рту, даря незабываемые вкусовые ощущения",
+    "price_kgs": 680,
+    "portion_weight_g": 275,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Салаты",
+    "name": "Вегги-салат",
+    "description": "Свежая свёкла и хрустящие листья айсберга. Яблоко и морковь добавляют лёгкую сладость, а красная капуста — пикантные нотки. Грецкие орехи и оливки вносят текстуру, а шпинат и сельдерей придают свежесть. Лимон добавляет лёгкую кислинку",
+    "price_kgs": 360,
+    "portion_weight_g": 200,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Салаты",
+    "name": "Вкусная свекла",
+    "description": "Нежная свёкла гармонично сочетается со свежим шпинатом и хрустящим айсбергом. Мята добавляет лёгкую свежесть, а бальзамический уксус — пикантную нотку. Страчателла придаёт блюду сливочность, а кедровые орехи вносят хрустящую текстуру",
+    "price_kgs": 450,
+    "portion_weight_g": 260,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Салаты",
+    "name": "Вкусный баклажан",
+    "description": "Хрустящие баклажаны в темпуре сочетаются с сочными овощами. Красный лук и помидоры добавляют сладость, а чеснок и оливковое масло — пикантность. Соус арой придаёт блюду уникальный вкус, а лолла росса и листья салата вносят свежесть. Турецкий сыр и ки",
+    "price_kgs": 550,
+    "portion_weight_g": 240,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Салаты",
+    "name": "Гаспачо",
+    "description": "Освежающий холодный суп из спелых свежих томатов с нежным сыром буратта, ароматным соусом песто, рукколой и микрозеленью. Дополняется хрустящими тостами, создавая легкое и гармоничное сочетание вкусов",
+    "price_kgs": 390,
+    "portion_weight_g": 350,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Салаты",
+    "name": "Греческий",
+    "description": "Свежий салат с хрустящими овощами и нежной текстурой сыра. Помидоры, огурцы и болгарский перец придают сочность, а оливки и маслины добавляют лёгкую пикантность. Брынза и страчателла вносят сливочный вкус, который гармонично сочетается с зеленью",
+    "price_kgs": 550,
+    "portion_weight_g": 355,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Салаты",
+    "name": "Капрезе",
+    "description": "Классический капрезе сочетает в себе свежесть помидоров и нежность моцареллы. Соус песто добавляет аромат, а крем бальзамический придаёт лёгкую кислинку. Кедровые орехи вносят хрустящую текстуру, а руккола и шпинат — свежесть. Вяленые помидоры черри",
+    "price_kgs": 650,
+    "portion_weight_g": 330,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Салаты",
+    "name": "Карпаччо с томатами",
+    "description": "Это легкая, сочная и эффектная овощная закуска, вдохновленная итальянской кухней",
+    "price_kgs": 590,
+    "portion_weight_g": 340,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Салаты",
+    "name": "Нисуаз",
+    "description": "Это освежающий и сытный салат с тунцом, овощами и зеленью. Апельсиновый дрессинг придаёт вкусу лёгкую кислинку",
+    "price_kgs": 790,
+    "portion_weight_g": 270,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Салаты",
+    "name": "Салат из индейки с руколой и овощами",
+    "description": "Нежный салат с филе индейки, дополненный сочными овощами. Руккола придаёт лёгкую горчинку, а авокадо — кремовую текстуру. Огурцы добавляют свежесть, а черри вносят сладковатые нотки",
+    "price_kgs": 810,
+    "portion_weight_g": 350,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Салаты",
+    "name": "Салат с антрекотом",
+    "description": "Это сытное и вкусное блюдо, где сочное жареное мясо сочетается с овощами, зеленью и ароматной заправкой",
+    "price_kgs": 860,
+    "portion_weight_g": 250,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Салаты",
+    "name": "Салат с индейкой",
+    "description": "Нежный салат с сочной индейкой. Капуста и фиолетовая капуста придают свежесть, а грецкие орехи добавляют хрустящую текстуру. Морковь и сельдерей вносят лёгкую сладость, а яблоки придают лёгкую кислинку. Петрушка и соус из майонеза, сметаны и горчицы",
+    "price_kgs": 540,
+    "portion_weight_g": 285,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Салаты",
+    "name": "Салат с кальмаром",
+    "description": "Это освежающий и сытный салат с кальмарами, овощами и зеленью. Картофель и яйцо делают его более сытным, а лимон и оливковое масло придают вкусу насыщенность",
+    "price_kgs": 560,
+    "portion_weight_g": 410,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Салаты",
+    "name": "Салат с креветками",
+    "description": "Этот салат сочетает в себе нежность и лёгкую пряность. Хрустящие овощи и зелень гармонично сочетаются с сочными креветками. Вяленые помидоры черри и оливковое масло придают изысканность и свежесть",
+    "price_kgs": 650,
+    "portion_weight_g": 230,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Салаты",
+    "name": "Салат с курицей",
+    "description": "Благодаря сочетанию легкоусвояемого белка и разнообразных компонентов такие салаты получаются сытными, но при этом могут быть лёгкими и сбалансированными",
+    "price_kgs": 640,
+    "portion_weight_g": 260,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Салаты",
+    "name": "Салат с сыром буррата",
+    "description": "Нежный салат с сыром буррата привлекает своим сливочным вкусом. Помидоры черри добавляют сочность, а соус песто придаёт лёгкую пикантность. Кедровые орехи вносят хрустящую текстуру, а руккола — свежесть. Крем бальзамический завершает вкусовую компози",
+    "price_kgs": 780,
+    "portion_weight_g": 270,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Салаты",
+    "name": "Цезарь с курицей",
+    "description": "Это аппетитный и сытный салат с нежным куриным филе, свежими помидорами и сухариками. Соус цезарь и пармезан придают вкусу насыщенность",
+    "price_kgs": 550,
+    "portion_weight_g": 275,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Горячие напитки",
+    "name": "Авторский латте",
+    "description": "Популярный кофейный напиток, состоящий из эспрессо и горячего молока. Является идеальным выбором для любителей кофе, которые предпочитают более мягкий и молочный вкус",
+    "price_kgs": 300,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Горячие напитки",
+    "name": "Авторский чай",
+    "description": "Напиток употребляется горячим, имеет уникальные вкусовые и ароматические характеристики",
+    "price_kgs": 390,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Горячие напитки",
+    "name": "Американо",
+    "description": "Классический кофейный напиток, обладающий крепким и насыщенным вкусом. Отлично подходит для пробуждения утром или в качестве освежающего напитка в течение дня",
+    "price_kgs": 210,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Горячие напитки",
+    "name": "Горячий шоколад",
+    "description": "Насыщенный и ароматный напиток, приготовленный на основе шоколада. Обладает богатым вкусом и нежной текстурой",
+    "price_kgs": 380,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Горячие напитки",
+    "name": "Какао",
+    "description": "Горячий напиток, который имеет насыщенный шоколадный вкус и богатый аромат",
+    "price_kgs": 260,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Горячие напитки",
+    "name": "Капучино",
+    "description": "Популярный кофейный напиток, который сочетает в себе насыщенный вкус эспрессо и мягкость молочной пены. Он отлично подойдёт для утреннего кофе-брейка или в качестве напитка в течение дня",
+    "price_kgs": 250,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Горячие напитки",
+    "name": "Кофе в дрип-пакетах",
+    "description": "Порционный фильтр-пакет с молотым кофе для быстрого приготовления методом пролива горячей водой прямо в чашке",
+    "price_kgs": 385,
+    "portion_weight_g": 5,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Горячие напитки",
+    "name": "Латте",
+    "description": "Кофейный напиток на основе молока, представляющий собой трёхслойную смесь из молочной пены, молока и кофе эспрессо. Является идеальным выбором для любителей кофе, которые предпочитают более мягкий и молочный вкус",
+    "price_kgs": 280,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Горячие напитки",
+    "name": "Латте Матча",
+    "description": "Напиток с нежным вкусом зелёного чая. Матча придаёт характерный аромат и лёгкую горчинку, эспрессо добавляет кофейную глубину. Латте Матча понравится любителям мягких кофейных напитков с нотами зелёного чая",
+    "price_kgs": 360,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Горячие напитки",
+    "name": "Мокко",
+    "description": "Две порции эспрессо, смешанные с полностью растаявшим шоколадом, и большая порция вспененного молока. Является идеальным выбором для любителей кофе, которые предпочитают более мягкий и молочный вкус",
+    "price_kgs": 330,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Горячие напитки",
+    "name": "Раф",
+    "description": "Горячий кофейный напиток на основе эспрессо, ванильного сахара и жирных сливок. Является отличным выбором для любителей кофе, которые предпочитают более мягкий и кремовый вкус",
+    "price_kgs": 390,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Горячие напитки",
+    "name": "Флэт-уайт",
+    "description": "Кофейный напиток на основе двойного эспрессо с добавлением молока",
+    "price_kgs": 260,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Горячие напитки",
+    "name": "Чай",
+    "description": "Напиток употребляется горячим, имеет свои уникальные вкусовые и ароматические характеристики",
+    "price_kgs": 240,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Горячие напитки",
+    "name": "Cold Brew",
+    "description": "Кофе, приготовленный методом длительного настаивания молотого кофе в холодной воде в течение 12-24 часов. Вкусы в ассортименте. Могут меняться в зависимости от сезона",
+    "price_kgs": 350,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Десерты",
+    "name": "Блинный торт",
+    "description": "Торт из блинов. Блины придают десерту особую текстуру, сахар — сладость, молоко — нежность. Блинный торт понравится любителям классических десертов",
+    "price_kgs": 240,
+    "portion_weight_g": 140,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Десерты",
+    "name": "Брауни классический",
+    "description": "Десерт с какао. Тесто придаёт плотную текстуру, какао — насыщенный шоколадный вкус. Брауни классический понравится любителям шоколадных десертов",
+    "price_kgs": 330,
+    "portion_weight_g": 120,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Десерты",
+    "name": "Грецкое печенье",
+    "description": "Печенье с грецкими орехами. Амарантовая мука придаёт текстуру, грецкие орехи — насыщенный вкус и хруст, сливочное масло — нежность, кунжут добавляет лёгкую ореховую нотку. Грецкое печенье понравится любителям рассыпчатого печенья с орехами",
+    "price_kgs": 100,
+    "portion_weight_g": 45,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Десерты",
+    "name": "Меренга фисташковая",
+    "description": "Десерт с воздушной текстурой и фисташковым вкусом. Меренга придаёт лёгкость и хрусткость, фисташковый крем добавляет нежный ореховый аромат. Меренга фисташковая понравится любителям лёгких десертов с фисташковой нотой",
+    "price_kgs": 300,
+    "portion_weight_g": 75,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Десерты",
+    "name": "Сан-Себастьян классический",
+    "description": "Творожный сыр и сахар. Творожный сыр придаёт десерту нежную текстуру и сливочный вкус, сахар — сладость. Сан-Себастьян классический понравится любителям творожных десертов",
+    "price_kgs": 310,
+    "portion_weight_g": 120,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Десерты",
+    "name": "Сан-Себастьян с шоколадной глазурью и ягодным конфитюром",
+    "description": "Сан-Себастьян с шоколадной глазурью представляет собой нежный бисквит, обрамленный богатым шоколадным покрытием. Сладость глазури дополняет вкус устоявшегося бисквита, создавая гармоничное сочетание. Десерт легкий и праздничный, идеален для завершени",
+    "price_kgs": 340,
+    "portion_weight_g": 140,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Десерты",
+    "name": "Слойка с творогом",
+    "description": "Выпечка с нежным творожным кремом и хрустящим слоёным тестом. Слойка с творогом понравится любителям сладкой выпечки с творожной начинкой",
+    "price_kgs": 140,
+    "portion_weight_g": 110,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Десерты",
+    "name": "Сочинские",
+    "description": "Пирожки с творогом. Тесто создаёт основу, творог придаёт нежность и сливочный вкус. Сочинские понравятся любителям творожной выпечки",
+    "price_kgs": 100,
+    "portion_weight_g": 130,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Десерты",
+    "name": "Тарталетка с голубикой",
+    "description": "Десерт с хрустящей основой и ягодной начинкой. Тарталетка с голубикой понравится любителям лёгких десертов с ягодным вкусом",
+    "price_kgs": 350,
+    "portion_weight_g": 100,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Десерты",
+    "name": "Торт Медовик",
+    "description": "Десерт с медовым вкусом. Имеет нежную текстуру. Мёд придаёт сладость и характерный аромат. Медовик понравится любителям классических сладких десертов",
+    "price_kgs": 220,
+    "portion_weight_g": 80,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Десерты",
+    "name": "Торт Орео",
+    "description": "Торт с печеньем Орео. Тесто создаёт основу десерта, печенье придаёт хрустящую текстуру, крем — нежную консистенцию. Торт Орео понравится любителям шоколадных десертов и печенья Орео",
+    "price_kgs": 260,
+    "portion_weight_g": 130,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Десерты",
+    "name": "Трайфл Фисташка-малиновая",
+    "description": "Фисташковый бисквит наполняет десерт тонким ореховым ароматом. Сыр креметте в сочетании со сливками формирует мягкую, нежную текстуру. Малиновый крем вносит яркую ягодную ноту и лёгкую кислинку. Вкус получается сбалансированным, с гармоничным перепле",
+    "price_kgs": 290,
+    "portion_weight_g": 170,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Десерты",
+    "name": "Трайфл Шоколадный",
+    "description": "Шоколадный бисквит придаёт десерту плотную основу и насыщенный вкус. Крем-чиз в сочетании со сливками создаёт нежную, бархатистую текстуру. Тёмный шоколад добавляет горьковатые нотки и углубляет шоколадный профиль. Миндальные слайсы вносят хрустящий",
+    "price_kgs": 310,
+    "portion_weight_g": 170,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Десерты",
+    "name": "Ягодный тарт",
+    "description": "Пирог с сочными ягодами и хрустящей корочкой. Ягодный тарт понравится любителям ягодных десертов с лёгкой кислинкой",
+    "price_kgs": 330,
+    "portion_weight_g": 100,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Алкоголь",
+    "name": "Bud",
+    "description": "Это пиво золотистого цвета с пышной пеной. Вкус богатый, сбалансированный, с лёгкой горчинкой и нотками солода. Послевкусие освежающее и бодрящее",
+    "price_kgs": 360,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Алкоголь",
+    "name": "Corona Extra",
+    "description": "Это светлое пиво с лёгкой горчинкой и насыщенным вкусом. Оно хорошо освежает и утоляет жажду",
+    "price_kgs": 430,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Алкоголь",
+    "name": "Heineken",
+    "description": "Это светлое пиво с лёгкой горчинкой и насыщенным вкусом. Оно хорошо освежает и утоляет жажду",
+    "price_kgs": 360,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Алкоголь",
+    "name": "Stella Artois",
+    "description": "Это пиво золотистого цвета с пышной пеной. Вкус богатый, сбалансированный, с лёгкой горчинкой и нотками солода. Послевкусие освежающее и бодрящее",
+    "price_kgs": 430,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Алкоголь",
+    "name": "Бренди Кыргызстан",
+    "description": "Напиток с насыщенным и многогранным вкусом. В нём можно почувствовать ноты карамели, а также лёгкую горечь и сладость. Послевкусие длительное и согревающее",
+    "price_kgs": 310,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Алкоголь",
+    "name": "Коктейль Aperol Sprits",
+    "description": "Это коктейль с ярким и многогранным вкусом. В нём можно почувствовать ноты цитрусовых, а также лёгкую горечь и сладость. Послевкусие освежающее и бодрящее",
+    "price_kgs": 710,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Алкоголь",
+    "name": "Коктейль Irish Coffee",
+    "description": "Коктейль с кофе и виски. Кофе придаёт глубину, виски — крепость, сливки добавляют нежность и мягкость, сахар — сладость. Irish Coffee понравится любителям согревающих напитков с насыщенным вкусом",
+    "price_kgs": 590,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Алкоголь",
+    "name": "Коктейль Martini Splash",
+    "description": "Коктейль с освежающим цитрусовым вкусом. Водка создаёт основу, трипл-сек добавляет сладость, лимонный сок придаёт кислинку. Martini Splash понравится любителям лёгких коктейлей с цитрусовыми нотами",
+    "price_kgs": 990,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Алкоголь",
+    "name": "Коктейль Лонг-Айленд",
+    "description": "Этот коктейль имеет сложный и многогранный вкус. В нём сочетаются ноты цитрусовых, лёгкая горечь и сладость. Послевкусие освежающее и бодрящее",
+    "price_kgs": 990,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Алкоголь",
+    "name": "Мохито",
+    "description": "Коктейль с мятой и лаймом. Мята придаёт свежесть, лайм — кислинку, ром добавляет крепость, содовая создаёт лёгкую газированность, лёд охлаждает. Мохито понравится любителям освежающих напитков",
+    "price_kgs": 670,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Алкоголь",
+    "name": "Пиво Urban 312",
+    "description": "Это отличный выбор для тех, кто хочет насладиться необычным вкусом и расслабиться после долгого дня",
+    "price_kgs": 290,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Алкоголь",
+    "name": "Ром Blanca",
+    "description": "Этот напиток обладает насыщенным и многогранным вкусом. В нём можно почувствовать ноты карамели, ванили и пряностей. Послевкусие длительное и тёплое. Изображение товара создано нейросетью и может отличаться от настоящего продукта",
+    "price_kgs": 310,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Алкоголь",
+    "name": "Ром Negra",
+    "description": "Этот напиток обладает насыщенным и многогранным вкусом. В нём можно почувствовать ноты карамели, ванили и пряностей. Послевкусие длительное и тёплое",
+    "price_kgs": 410,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Пицца",
+    "name": "BBQ",
+    "description": "Блюдо представляет собой пиццу с основой из тонкого теста. В качестве соуса используется заправка ранч и ароматный соус песто. Сыр моцарелла в рассоле придаёт блюду нежность и сливочный вкус. Пряный аромат оливкового масла гармонично сочетается с рук",
+    "price_kgs": 690,
+    "portion_weight_g": 540,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Пицца",
+    "name": "Болоньезе",
+    "description": "Блюдо представляет собой пиццу с основой из тонкого теста. В качестве соуса используется густая и ароматная красная заправка. Сыр моцарелла в рассоле придаёт блюду нежность и сливочный вкус. Завершает композицию пряный аромат базилика и лёгкое послев",
+    "price_kgs": 770,
+    "portion_weight_g": 520,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Пицца",
+    "name": "Капричоза",
+    "description": "Блюдо представляет собой пиццу с основой из тонкого теста. В качестве соуса используется густая и ароматная красная заправка. Сыр моцарелла в рассоле придаёт блюду нежность и сливочный вкус. Завершает вкусовую композицию пряный аромат оливкового масл",
+    "price_kgs": 750,
+    "portion_weight_g": 500,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Пицца",
+    "name": "Карбонара",
+    "description": "Блюдо представляет собой пиццу с основой из тонкого теста. В качестве соуса используется заправка ранч. Сыр моцарелла в рассоле придаёт блюду нежность и сливочный вкус. Завершает вкусовую композицию пряный аромат оливкового масла. Шампиньоны добавляю",
+    "price_kgs": 720,
+    "portion_weight_g": 530,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Пицца",
+    "name": "Маргарита",
+    "description": "Блюдо представляет собой пиццу с основой из тонкого теста. В качестве соуса используется густая и ароматная красная заправка. Сыр моцарелла в рассоле придаёт блюду нежность и сливочный вкус. Пряный аромат оливкового масла гармонично сочетается с бази",
+    "price_kgs": 640,
+    "portion_weight_g": 380,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Пицца",
+    "name": "Пеперони",
+    "description": "Блюдо представляет собой пиццу с основой из тонкого теста. В качестве соуса используется густая и ароматная красная заправка. Сыр моцарелла в рассоле придаёт блюду нежность и сливочный вкус. Завершает вкусовую композицию пряный аромат оливкового масл",
+    "price_kgs": 740,
+    "portion_weight_g": 440,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Пицца",
+    "name": "Песто",
+    "description": "Тесто покрыто соусом песто, который придаёт блюду яркий вкус. Моцарелла добавляет сливочность, а вяленые помидоры черри — лёгкую сладость. Руккола вносит свежесть и лёгкость",
+    "price_kgs": 790,
+    "portion_weight_g": 410,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Пицца",
+    "name": "Пиканта",
+    "description": "Блюдо представляет собой пиццу с основой из тонкого теста. В качестве соуса используется заправка ранч и ароматный соус песто. Сыр моцарелла в рассоле придаёт блюду нежность и сливочный вкус. Пряный аромат оливкового масла гармонично сочетается с рук",
+    "price_kgs": 690,
+    "portion_weight_g": 455,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Пицца",
+    "name": "Пицца с семгой и страчателлой",
+    "description": "Пицца с румяной корочкой и начинкой. Тесто идеально сочетается с красным соусом и сыром моцарелла. Нежный сыр страчателла и маринованная сёмга добавляют вкусу изысканности. Изысканность подчёркивает пряная руккола (30 см)",
+    "price_kgs": 860,
+    "portion_weight_g": 490,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Пицца",
+    "name": "Пицца с чучуком",
+    "description": "Это интересное гастрономическое сочетание: классическое тесто с национальным колоритом",
+    "price_kgs": 850,
+    "portion_weight_g": 480,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Пицца",
+    "name": "Цезарь",
+    "description": "Пицца имеет мягкую и воздушную основу, которая идеально сочетается с сочными и ароматными ингредиентами. Вкус блюда насыщенный и пикантный, с лёгкой солоноватостью. Пицца подаётся горячей",
+    "price_kgs": 790,
+    "portion_weight_g": 625,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Пицца",
+    "name": "Четыре сыра",
+    "description": "Это блюдо представляет собой круглую открытую лепёшку с начинкой из смеси четырёх видов сыра. Она имеет богатый вкус: острый, солёный, сладковатый и слегка кислый. Сытное, согревающее блюдо с классическим сочетанием вкусов (30 см)",
+    "price_kgs": 850,
+    "portion_weight_g": 450,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Сэндвичи",
+    "name": "Бейгл с тунцом",
+    "description": "Завтрак представляет собой сытный и питательный приём пищи, который заряжает энергией на весь день. Это время, когда можно насладиться тёплым и ароматным блюдом, которое дарит ощущение уюта и комфорта",
+    "price_kgs": 390,
+    "portion_weight_g": 290,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Сэндвичи",
+    "name": "Гирос с курицей и греческим йогуртом в печи",
+    "description": "Завтрак представляет собой сытный и питательный приём пищи, который заряжает энергией на весь день. Это время, когда можно насладиться тёплым и ароматным блюдом, которое дарит ощущение уюта и комфорта",
+    "price_kgs": 440,
+    "portion_weight_g": 390,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Сэндвичи",
+    "name": "Клаб-сэндвич",
+    "description": "Это аппетитный и сытный клаб-сэндвич с нежным куриным филе, свежими помидорами и огурцами, а также капустой. Соус тартар и сыр чеддер придают сэндвичу нежность и пикантность, а яйцо добавляет блюду изюминку",
+    "price_kgs": 390,
+    "portion_weight_g": 280,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Сэндвичи",
+    "name": "Мега сэндвич с курицей из печи",
+    "description": "Сэндвич с курицей и сочными ингредиентами. Курица су-вид придаёт сочность, соус BBQ — дымный вкус, моцарелла добавляет сливочность, маринованный лук — пикантность, руккола и помидоры вносят свежесть. Мегасэндвич с курицей из печи понравится любителям",
+    "price_kgs": 650,
+    "portion_weight_g": 600,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Сэндвичи",
+    "name": "Мега сэндвич с фаршем Болоньезе из печи",
+    "description": "Сэндвич с фаршем болоньезе и сочными ингредиентами. Фарш болоньезе придаёт насыщенность, соус ранч — нежность, маринованный лук добавляет пикантность, солёные огурцы — солоноватость, моцарелла вносит сливочность. Мегасэндвич с фаршем болоньезе понрав",
+    "price_kgs": 670,
+    "portion_weight_g": 540,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Сэндвичи",
+    "name": "Сэндвич Капрезе из печи",
+    "description": "Нежный сэндвич на основе фокаччи с запечённой сёмгой. Внутри — маринованная сёмга, покрытая красным соусом. Айсберг и помидоры добавляют свежесть, а сыр моцарелла придаёт сливочность. Соус ранч обогащает вкус",
+    "price_kgs": 390,
+    "portion_weight_g": 310,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Сэндвичи",
+    "name": "Сэндвич с ветчиной",
+    "description": "Багет с отрубями, наполненный говяжьей ветчиной, свежими огурцами и томатами. Дополнен моцареллой, соусом ранч и лёгким минусом салата",
+    "price_kgs": 390,
+    "portion_weight_g": 350,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Сэндвичи",
+    "name": "Сэндвич с колбасой из печи",
+    "description": "Сытный сэндвич с колбасой на основе теста для пиццы. Внутри — колбаса, придающая насыщенный вкус. Маринованный лук добавляет пикантности, а руккола и помидоры — свежести. Соусы ранч и песто обогащают вкус, а сыр моцарелла делает блюдо более нежным",
+    "price_kgs": 390,
+    "portion_weight_g": 330,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Сэндвичи",
+    "name": "Сэндвич с курицей",
+    "description": "Сочный сэндвич с нежным куриным филе. Филе обжарено до золотистой корочки и приправлено солью и перцем. Мини-багет дополняет хрустящую текстуру, а соус тартар придаёт лёгкую пикантность. Свежие овощи — капуста айсберг, помидоры и огурцы — добавляют с",
+    "price_kgs": 380,
+    "portion_weight_g": 285,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Сэндвичи",
+    "name": "Сэндвич с курицей из печи",
+    "description": "Это нежная куриная грудка между двумя мягкими ломтиками хлеба. Каждый укус дарит насыщенный вкус и ощущение сытости, что делает его отличным выбором для перекуса",
+    "price_kgs": 410,
+    "portion_weight_g": 320,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Сэндвичи",
+    "name": "Сэндвич с семгой из печи",
+    "description": "Нежный сэндвич на основе фокаччи с запечённой сёмгой. Внутри — маринованная сёмга, покрытая красным соусом. Айсберг и помидоры добавляют свежесть, а сыр моцарелла придаёт сливочность. Соус ранч обогащает вкус",
+    "price_kgs": 490,
+    "portion_weight_g": 320,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Паста",
+    "name": "Арабьята",
+    "description": "Блюдо представляет собой порцию пасты пенне с насыщенным соусом. В его основе — сливочное масло и чёрный перец, которые создают пикантный вкус. Аромат базилика и петрушки гармонично дополняет остроту перца чили. Завершает композицию тёртый пармезан",
+    "price_kgs": 540,
+    "portion_weight_g": 350,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Паста",
+    "name": "Болоньезе",
+    "description": "Блюдо представляет собой порцию спагетти, поданную с насыщенным томатным супом. Аппетитный аромат базилика и нежный вкус пармезана гармонично сочетаются с упругостью пасты и лёгкой кислинкой помидоров черри. Свежая петрушка придаёт блюду особую пикан",
+    "price_kgs": 680,
+    "portion_weight_g": 460,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Паста",
+    "name": "Паста в сырном соусе",
+    "description": "Блюдо состоит из порции пасты пенне и нежного соуса на основе моцареллы и креметте. Аромат сливок гармонично сочетается с запахом свежей зелени. Помидоры черри и микрозелень придают пасте пикантность, а соль и перец — лёгкую остроту",
+    "price_kgs": 540,
+    "portion_weight_g": 310,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Паста",
+    "name": "Паста ризони с тушенкой",
+    "description": "Это сытное и быстрое блюдо, которое сочетает итальянскую пасту и консервированное мясо",
+    "price_kgs": 990,
+    "portion_weight_g": 500,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Паста",
+    "name": "Паста ризони со шпинатом с курицей",
+    "description": "Это сытное и при этом лёгкое блюдо, где нежная паста в виде крупных зёрен (которую ещё называют орзо) гармонично сочетается с сочным куриным филе, свежим шпинатом и сливочным соусом",
+    "price_kgs": 760,
+    "portion_weight_g": 430,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Паста",
+    "name": "Паста с кониной",
+    "description": "Это блюдо, в котором макаронные изделия сочетаются с мясом лошади. Оно может быть приготовлено в разных вариациях: с насыщенным мясным соусом, с добавлением овощей, специй, сыра или сливок",
+    "price_kgs": 690,
+    "portion_weight_g": 400,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Паста",
+    "name": "Паста с креветками",
+    "description": "Блюдо, в котором гармонично сочетаются сочность и нежность вкуса, порадует любителей изысканной кухни",
+    "price_kgs": 910,
+    "portion_weight_g": 380,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Паста",
+    "name": "Паста с курицей и грибами",
+    "description": "Блюдо состоит из пасты пенне и нежного соуса на основе куриного филе, грибов и сливок. Соус имеет лёгкую кислинку, которая гармонично сочетается с ароматом оливкового масла и базилика. Вяленые помидоры черри и шпинат придают пасте пикантность, а крем",
+    "price_kgs": 720,
+    "portion_weight_g": 410,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Паста",
+    "name": "Паста с телятиной",
+    "description": "Блюдо состоит из пасты и сочного соуса на основе телятины. Мясо тушится с красным луком и болгарским перцем, что придаёт ему сладковатый вкус. Аромат чесночного масла и микрозелени добавляет пикантности, а маслины и оливки вносят в блюдо лёгкую солон",
+    "price_kgs": 780,
+    "portion_weight_g": 480,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Паста",
+    "name": "Паста с форелью и цукини",
+    "description": "Блюдо представляет собой порцию пасты с нежным соусом на основе филе форели, сливок и сливочного масла. Цукини придают пасте лёгкую хрустящую текстуру. Вяленые помидоры черри и петрушка добавляют пикантности, а креметте и пармезан делают вкус соуса б",
+    "price_kgs": 780,
+    "portion_weight_g": 440,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Гарниры",
+    "name": "Брокколи",
+    "description": "Полезное блюдо, которое может быть использовано самостоятельно или как гарнир. Прекрасно гармонирует с рыбой и мясом",
+    "price_kgs": 220,
+    "portion_weight_g": 150,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Гарниры",
+    "name": "Гречка",
+    "description": "Идеально сочетается с различными соусами, овощами или мясом. Может быть использована в качестве гарнира или основного блюда",
+    "price_kgs": 180,
+    "portion_weight_g": 150,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Гарниры",
+    "name": "Картофель фри",
+    "description": "Картофель, обжаренный до золотистой корочки, хрустящий снаружи и мягкий внутри. Является популярным гарниром или закуской, которая отлично сочетается с различными соусами",
+    "price_kgs": 220,
+    "portion_weight_g": 115,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Гарниры",
+    "name": "Картофельное пюре",
+    "description": "Универсальное блюдо, приготовленное из толченого картофеля. Обладает нежной кремообразной текстурой и богатым сливочным вкусом",
+    "price_kgs": 190,
+    "portion_weight_g": 150,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Гарниры",
+    "name": "Картофельные дольки",
+    "description": "Картофель, обжаренный до золотистой корочки, хрустящий снаружи и мягкий внутри. Является популярным гарниром или закуской, которая отлично сочетается с различными соусами",
+    "price_kgs": 250,
+    "portion_weight_g": 120,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Гарниры",
+    "name": "Овощи гриль",
+    "description": "Овощи, приготовленные на гриле. Баклажаны и кабачки придают нежность, болгарский перец — сладковатый вкус, красный лук добавляет пикантность, шампиньоны вносят грибной аромат, помидоры — сочность. Овощи гриль понравятся любителям лёгких и ароматных б",
+    "price_kgs": 250,
+    "portion_weight_g": 150,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Гарниры",
+    "name": "Рис",
+    "description": "Универсальный гарнир с легким ароматом и нейтральным вкусом",
+    "price_kgs": 190,
+    "portion_weight_g": 150,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Детское меню",
+    "name": "Мини-бургер",
+    "description": "Блюдо сочетает в себе нежность телячьей котлеты и пикантность соусов. Помидоры и корнишоны придают вкусу лёгкую кислинку, а картофель фри и соус тартар добавляют сочности. Булочка и соус барбекю вносят насыщенность и мягкость. Кетчуп завершает вкусов",
+    "price_kgs": 430,
+    "portion_weight_g": 210,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Детское меню",
+    "name": "Наггетсы",
+    "description": "Отлично сочетаются с различными соусами, овощами или салатами, чтобы создать более полноценное и сытное блюдо",
+    "price_kgs": 520,
+    "portion_weight_g": 110,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Детское меню",
+    "name": "Сосиски с картофельным пюре",
+    "description": "Это простое и сытное блюдо из нежных сосисок и воздушного картофельного пюре. Микрозелень придаёт вкусу свежесть",
+    "price_kgs": 330,
+    "portion_weight_g": 270,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Детское меню",
+    "name": "Суп-лапша",
+    "description": "Блюдо сочетает в себе нежность куриного филе и насыщенность бульона. Лапша придаёт супу сытность, а зелёное масло и укроп — свежесть и лёгкую пикантность",
+    "price_kgs": 290,
+    "portion_weight_g": 350,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Детское меню",
+    "name": "Фрикадельки с пюре",
+    "description": "Это нежные фрикадельки из курицы с картофельным пюре и томатным супом. Петрушка придаёт вкусу свежесть",
+    "price_kgs": 380,
+    "portion_weight_g": 290,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Напитки",
+    "name": "Borjomi",
+    "description": "Газированный напиток с нейтральным вкусом",
+    "price_kgs": 350,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Напитки",
+    "name": "Gracio",
+    "description": "Негазированный освежающий напиток",
+    "price_kgs": 110,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Напитки",
+    "name": "Pepsi",
+    "description": "Освежающий газированный напиток",
+    "price_kgs": 140,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Напитки",
+    "name": "Schweppes",
+    "description": "Стимулирующий газированный напиток",
+    "price_kgs": 220,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Напитки",
+    "name": "Вода ASU",
+    "description": "Обладает нейтральным вкусом",
+    "price_kgs": 60,
+    "portion_weight_g": null,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Супы",
+    "name": "Грибной",
+    "description": "Это ароматный суп с кусочками грибов и овощей. Вешенки и шампиньоны добавляют вкусу насыщенности. Репчатый лук и картофель делают блюдо сытным. Чеснок, оливковое и сливочное масло создают многогранный вкус. Соус ворчестер придаёт пикантности, а сливк",
+    "price_kgs": 420,
+    "portion_weight_g": 350,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Супы",
+    "name": "Домашний",
+    "description": "Блюдо сочетает в себе нежность куриного филе и насыщенность бульона. Лапша придаёт супу сытность, а зелёное масло и укроп — свежесть и лёгкую пикантность",
+    "price_kgs": 310,
+    "portion_weight_g": 350,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Супы",
+    "name": "Суп чечевичный",
+    "description": "Это сытное и ароматное блюдо, которое сочетает в себе питательность чечевицы и богатство овощей. Репчатый лук, болгарский перец, морковь и сельдерей добавляют супу сочности и сладости. Специи, томатная паста, оливковое и сливочное масло создают насыщ",
+    "price_kgs": 310,
+    "portion_weight_g": 350,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Супы",
+    "name": "Том ям",
+    "description": "Это ароматный суп с морепродуктами и грибами. Тигровые креветки и филе судака и форели добавляют вкуса и сытности. Паста том ям, листья лайма, лемонграсс и лимон создают многогранный вкус. Кокосовое молоко придаёт нежности, а шампиньоны и зелень — пр",
+    "price_kgs": 810,
+    "portion_weight_g": 320,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Бургеры",
+    "name": "С куриным филе из печи",
+    "description": "Бургер с сочным куриным филе. Куриное филе придаёт лёгкость и нежность, сыр чеддер — сливочность, соус тартар добавляет пикантность, салат айсберг, красный лук, корнишоны и помидоры вносят свежесть. Бургер с куриным филе понравится любителям лёгких и",
+    "price_kgs": 590,
+    "portion_weight_g": 340,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Бургеры",
+    "name": "С телячьей котлетой из печи",
+    "description": "Бургер с сочной телячьей котлетой. Котлета по-хорватски придаёт насыщенность, сыр чеддер — сливочность, соус тартар добавляет пикантность, салат айсберг, красный лук, корнишоны и помидоры вносят свежесть. Бургер с телячьей котлетой понравится любител",
+    "price_kgs": 610,
+    "portion_weight_g": 410,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Выпечка",
+    "name": "Бородинский с грецким орехом",
+    "description": "Бутербродно Бородинский хлеб с орехами, подаётся с вами завтраками (2 ломтика)",
+    "price_kgs": 40,
+    "portion_weight_g": 20,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  },
+  {
+    "category": "Выпечка",
+    "name": "Тостерный хлеб",
+    "description": "Пищевой продукт, получаемый при выпечке теста (2 кусочка)",
+    "price_kgs": 30,
+    "portion_weight_g": 20,
+    "source": "Yandex Maps / Yango Deli menu capture",
+    "source_note": "Delivery menu; on-site dishes and prices may differ."
+  }
+]

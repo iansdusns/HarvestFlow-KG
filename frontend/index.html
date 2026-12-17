@@ -22,6 +22,7 @@
 
             <nav>
                 <a href="#dashboard" class="nav-link active">▦ Dashboard</a>
+                <a href="#menu" class="nav-link">☷ Menu</a>
                 <a href="#inventory" class="nav-link">▤ Inventory</a>
                 <a href="#forecast" class="nav-link">◷ AI Forecast</a>
                 <a href="#procurement" class="nav-link">🛒 Procurement</a>
@@ -113,7 +114,41 @@
                     <div id="forecast-method" class="forecast-method"></div>
                 </div>
             </section>
+<section id="menu" class="content-section">
 
+    <div class="section-heading">
+        <div>
+            <h2>Capito Menu</h2>
+            <p>Explore dishes and prices from the Capito menu</p>
+        </div>
+        <span class="tag">196 MENU ITEMS</span>
+    </div>
+
+    <div class="panel">
+        <div class="form-group">
+            <label for="menu-search">Search dishes</label>
+            <input
+                type="text"
+                id="menu-search"
+                placeholder="Search by dish name..."
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="menu-category">Category</label>
+            <select id="menu-category">
+                <option value="">All categories</option>
+            </select>
+        </div>
+
+        <p id="menu-count">Loading menu...</p>
+
+        <div id="menu-list" class="suppliers-grid">
+            <p class="loading">Loading Capito menu...</p>
+        </div>
+    </div>
+
+</section>
             <section id="inventory" class="content-section">
                 <div class="section-heading">
                     <div>
